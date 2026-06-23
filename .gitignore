@@ -1,0 +1,21 @@
+# Node.js 패키지 파일 (가장 중요: 절대 올리면 안 됨)
+node_modules/
+
+# 컴파일된 결과물 (TypeScript가 변환한 JS 파일들)
+out/
+dist/
+
+# 확장 프로그램 패키징 파일
+*.vsix
+
+# 에디터 및 OS 설정 파일
+.vscode-test/
+.DS_Store
+Thumbs.db
+
+# 로그 파일
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
